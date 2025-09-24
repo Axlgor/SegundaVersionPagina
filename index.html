@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!--informacion de la pagina-->
+    <meta charset="utf-8" />
+    <title>Tarea1</title>
+    <meta name="autor" content="Axel Leiton" />
+    <meta name="descripcion" content="Tarea1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <base href="" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div id="wrapper">
+      <!--Emcabezado-->
+      <header id="header">
+        <h1>Tarea1</h1>
+        <h1>Acxel Leiton Carballo</h1>
+        <img src="images/avatar.png" alt="avatar" width="100" height="100" />
+      </header>
+
+      <div>
+        <header>
+          <h2>Tipos de lista</h2>
+        </header>
+        <div class="contenedor">
+          <div>
+            <nav id="menu">
+              <ol>
+                <li><a>lista ordenada</a></li>
+                <li>
+                  <a>con <code>&lt;ol&gt; </code> </a>
+                </li>
+                <li>
+                  <a>y <code>&lt;li&gt;</code></a>
+                </li>
+              </ol>
+            </nav>
+          </div>
+
+          <div>
+            <aside id="menu">
+              <div class="entry-tittle"></div>
+              <ul>
+                <li><a>lista </a></li>
+                <li><a>desordenada</a></li>
+                <li><a>con &lt;ul&gt;</a></li>
+              </ul>
+            </aside>
+          </div>
+
+          <div>
+            <dl>
+              <dt>&lt;dl&gt; , &lt;dt&gt; y &lt;dd&gt;</dt>
+              <dd>Funcionan para agregar un término y su definición</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <main id="content">
+      <section>
+        <header><h2>Multimedia</h2></header>
+        <div class="contenedor">
+          <div>
+            <figure>
+              <img
+                src="images/codigo.jpg"
+                alt="coding"
+                withd="200"
+                height="100"
+              />
+              <figcaption>
+                Este es el
+                <code>
+                  &lt;figure&gt;<br />
+                  y &lt;figcaption&gt;</code
+                >
+              </figcaption>
+            </figure>
+          </div>
+
+          <div>
+            <picture>
+              <header>
+                <h3>&lt;picture&gt; y &lt;source&gt;</h3>
+                maneja la imagenm según el dispositivo
+              </header>
+              <source srcset="images/htmlogo.webp" type="images/webp" />
+              <source srcset="images/logohtml.png" type="images/png" />
+              <img
+                src="images/htmlogo.webp"
+                alt="Ejemplo de imagen adaptable"
+                width="100"
+                height="100"
+              />
+            </picture>
+          </div>
+
+          <div>
+            <header><h3>&lt;canvas&gt;</h3></header>
+            <canvas
+              id="miCanvas"
+              width="200"
+              height="100"
+              style="border: 1px solid black"
+            ></canvas>
+
+            <script>
+              const c = document.getElementById("miCanvas");
+              const ctx = c.getContext("2d");
+              ctx.fillStyle = "red";
+              ctx.fillRect(20, 20, 150, 50);
+            </script>
+          </div>
+          <svg width="200" height="200">
+            <circle cx="100" cy="100" r="80" fill="blue" />
+            <text
+              x="100"
+              y="110"
+              font-size="20"
+              text-anchor="middle"
+              fill="white"
+            >
+              &lt;SVG&gt;
+            </text>
+          </svg>
+        </div>
+      </section>
+
+      <div class="contenedor">
+        <div>
+          <header>
+            <h3>&lt;video&gt; y &lt;track&gt;</h3>
+            mirar los subtitulos
+          </header>
+
+          <video controls width="200">
+            <source src="videos/video.mp4" type="video/mp4" />
+            <track
+              src="subtitulos/subtitulos.vvt"
+              kind="subtitles"
+              srclang="es"
+              label="Español"
+            />
+          </video>
+        </div>
+
+        <div>
+          <header>
+            <h3>&lt;audio&gt;</h3>
+          </header>
+
+          <audio controls>
+            <source src="audios/audio.mp3" type="audio/mpeg" />
+          </audio>
+        </div>
+
+        <div>
+          <header>
+            <h3>&lt;iframe&gt;</h3>
+          </header>
+          <iframe
+            src="https://campus.utn.ac.cr/"
+            width="400"
+            height="200"
+            title="Esto es iframe"
+            style="border: 2px solid red"
+          >
+          </iframe>
+        </div>
+      </div>
+
+      <section>
+        <header>
+          <h2>Interactivos</h2>
+        </header>
+        <div class="contenedor">
+          <details>
+            <summary>
+              <code> De que trata &lt;summary&gt; y &lt;details&gt; </code>
+            </summary>
+            <p>
+              <code>
+                Details define un elemento que puede expandirse para ver mas, el
+                summary es su titulo</code
+              >
+            </p>
+          </details>
+
+          <div>
+            <dialog id="emerg">
+              <code>Utilizando el &lt;dialog&gt;</code>
+              <button onclick="document.getElementById('emerg').close()">
+                cerrar
+              </button>
+            </dialog>
+          </div>
+
+          <button onclick="document.getElementById('emerg').showModal()">
+            Abrir diálogo
+          </button>
+        </div>
+      </section>
+
+      <section>
+        <header>
+          <h2>Tipos de texto</h2>
+        </header>
+
+        <div class="contenedor">
+          <div>
+            <header>
+              <h3>&lt;p&gt;</h3>
+            </header>
+            <p>
+              Un parrafo normal<br />
+              se maneja con saltos de linea<br />
+            </p>
+          </div>
+
+          <div>
+            <header>
+              <h3>&lt;pre&gt;</h3>
+            </header>
+            <pre>
+              Puedes
+                Escribir
+                  Como 
+                    quieras
+            </pre>
+          </div>
+
+          <div>
+            <header>
+              <h3>&lt;blockquote&gt;</h3>
+            </header>
+            <blockquote>"citas largas"</blockquote>
+          </div>
+
+          <div>
+            <header>
+              <h3>&lt;q&gt;</h3>
+            </header>
+            <p>
+              se usa <q>dentro de párrafos</q><br />
+              pone <q>comillas</q>
+            </p>
+          </div>
+
+          <div>
+            <header>
+              <h3>&lt;cite&gt;</h3>
+            </header>
+            <p>
+              se usa <cite>dentro de párrafos</cite><br />
+              para libros o titulos <cite>Principito</cite>
+            </p>
+          </div>
+        </div>
+
+        <div class="contenedor">
+          <div>
+            <header>
+              <h3>&lt;abbr&gt; &lt;dfn&gt;</h3>
+            </header>
+            <p>abbr = <abbr title="Define una abreviatura">DUA</abbr>.</p>
+            <p>
+              dfn =
+              <dfn title="Define un término">DUT</dfn>
+            </p>
+          </div>
+
+          <div>
+            <header>
+              <h3>&lt;code&gt;</h3>
+            </header>
+            <p>muestra en fuente <code>monoespaciada </code></p>
+          </div>
+
+          <div>
+            <header>
+              <h3>&lt;kbd&gt;</h3>
+            </header>
+            <p>muestra las teclas <kbd>Ctrl</kbd></p>
+          </div>
+
+          <div>
+            <header>
+              <h3>varios</h3>
+            </header>
+            <p>
+              &lt;b&gt; = <b>Negrita</b><br />
+              &lt;strong&gt; = <strong>Texto Fuerte</strong><br />
+              &lt;i&gt; = <i>Texto en cursiva</i><br />
+              &lt;em&gt; = <em>Texto Enfático</em><br />
+            </p>
+          </div>
+
+          <div>
+            <p>
+              &lt;mark&gt; = <mark>Texto Resaltado</mark><br />
+              &lt;small&gt; = <small>Texto pequeño</small><br />
+              &lt;del&gt; = <del>Texto eliminado</del><br />
+              &lt;ins&gt; = <ins>Texto modificado</ins><br />
+            </p>
+          </div>
+          <div>
+            <p>
+              &lt;sub&gt; = <sub>subtexto</sub><br />
+              &lt;sup&gt; = <sup>superíndice</sup><br />
+              &lt;time&gt; = <time datetime="2025-09-24">fecha 24 sep 2025</time
+              ><br />
+              &lt;data&gt; = <data value="600">asigna un valor</data><br />
+              &lt;sup&gt; = se le da
+              <span style="color: red">formato al texto</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <header>
+          <h2>Enlaces</h2>
+        </header>
+        <div class="contenedor2">
+          <div>
+            <a href="https://campus.utn.ac.cr/">Campus con &lt;a&gt;</a>
+          </div>
+          <div>
+            <header>
+              <h3>&lt;map&gt; y &lt;area&gt;</h3>
+              <h4>Click en Alajuela</h4>
+            </header>
+            <img
+              src="images/mapa.png"
+              alt="mapaInteractivo"
+              usemap="#costarica"
+            />
+            <map name="costarica">
+              <area
+                target=""
+                alt="Provincia Alajuela"
+                title="Provincia Alajuela"
+                href="https://es.wikipedia.org/wiki/Provincia_de_Alajuela"
+                coords="100,39,25"
+                shape="circle"
+              />
+            </map>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <!--informacion del creador-->
+      <address>
+        Pagina creada por Acxel Leiton.<br />
+        comando utilizado:<code>&lt;address&gt;</code>.<br />
+      </address>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+
+header h1 {
+    font-family: 'Georgia', serif;
+    font-size: 25px;
+    color: #030303;
+}
+header h2 {
+    font-family: 'Georgia', serif;
+    font-size: 20px;
+    color: #cc2900;
+}
+header h3 {
+    font-family: 'Georgia', serif;
+    font-size: 15px;
+    color: #3600cc;
+}
+.contenedor {
+    display: flex; 
+    gap: 10px;     
+    
+}
+kbd {
+    background-color: #eee;  
+    border: 1px solid #aaa;   
+    padding: 2px 5px;         
+    border-radius: 3px;       
+    font-family: monospace;   
+}
+.contenedor2 {
+    display: flex; 
+    gap: 40px;     
+}
+.contenedor > div {
+    padding: 10px;
+    border-right: 2px solid black; 
+     border-bottom: brown;
+}
+.contenedor > div:last-child {
+    border-right: none;
+   
+}
