@@ -12,47 +12,62 @@
   </head>
 
   <body>
-    <div id="wrapper">
+    <div id="">
       <!--Emcabezado-->
-      <header id="header">
-        <h1>Tarea1</h1>
-        <h1>Acxel Leiton Carballo</h1>
-        <img src="images/avatar.png" alt="avatar" width="100" height="100" />
+      <header id="primero">
+        <h1>
+          Tarea2<br />
+          Acxel Leiton Carballo
+        </h1>
+
+        <img
+          src="images/avatar.png"
+          alt="avatar"
+          width="100"
+          height="100"
+          id="avatar"
+        />
       </header>
 
-      <div>
+      <div id="listas">
         <header>
           <h2>Tipos de lista</h2>
         </header>
         <div class="contenedor">
           <div>
-            <nav id="menu">
+            <nav>
               <ol>
                 <li><a>lista ordenada</a></li>
                 <li>
-                  <a>con <code>&lt;ol&gt; </code> </a>
+                  <a
+                    >con
+                    <span>&lt;ol&gt;</span>
+                  </a>
                 </li>
                 <li>
-                  <a>y <code>&lt;li&gt;</code></a>
+                  <a>y <span>&lt;li&gt;</span></a>
                 </li>
               </ol>
             </nav>
           </div>
 
           <div>
-            <aside id="menu">
-              <div class="entry-tittle"></div>
+            <aside>
               <ul>
                 <li><a>lista </a></li>
                 <li><a>desordenada</a></li>
-                <li><a>con &lt;ul&gt;</a></li>
+                <li>
+                  <a>con <span>&lt;ul&gt;</span></a>
+                </li>
               </ul>
             </aside>
           </div>
 
           <div>
             <dl>
-              <dt>&lt;dl&gt; , &lt;dt&gt; y &lt;dd&gt;</dt>
+              <dt>
+                <span>&lt;dl&gt; , &lt;dt&gt; y &lt;dd&gt;</span>
+              </dt>
               <dd>Funcionan para agregar un término y su definición</dd>
             </dl>
           </div>
@@ -60,11 +75,11 @@
       </div>
     </div>
 
-    <main id="content">
-      <section>
+    <main>
+      <section id="multimedia">
         <header><h2>Multimedia</h2></header>
         <div class="contenedor">
-          <div>
+          <div id="Mulprimero">
             <figure>
               <img
                 src="images/codigo.jpg"
@@ -75,8 +90,8 @@
               <figcaption>
                 Este es el
                 <code>
-                  &lt;figure&gt;<br />
-                  y &lt;figcaption&gt;</code
+                  <span>&lt;figure&gt;</span><br />
+                  y <span>&lt;figcaption&gt;</span></code
                 >
               </figcaption>
             </figure>
@@ -86,7 +101,6 @@
             <picture>
               <header>
                 <h3>&lt;picture&gt; y &lt;source&gt;</h3>
-                maneja la imagenm según el dispositivo
               </header>
               <source srcset="images/htmlogo.webp" type="images/webp" />
               <source srcset="images/logohtml.png" type="images/png" />
@@ -95,7 +109,13 @@
                 alt="Ejemplo de imagen adaptable"
                 width="100"
                 height="100"
+                id="logohtml"
               />
+              <p>
+                maneja la imagen según el dispositivo <br />
+                ademas, el <span>&lt;float&gt;</span> ayuda a comodar el texto
+                alrededor
+              </p>
             </picture>
           </div>
 
@@ -120,9 +140,9 @@
             <text
               x="100"
               y="110"
-              font-size="20"
+              font-size="largas"
               text-anchor="middle"
-              fill="white"
+              fill="yellow"
             >
               &lt;SVG&gt;
             </text>
@@ -130,69 +150,74 @@
         </div>
       </section>
 
-      <div class="contenedor">
-        <div>
-          <header>
-            <h3>&lt;video&gt; y &lt;track&gt;</h3>
-            mirar los subtitulos
-          </header>
+      <section id="multimedia">
+        <div class="contenedor">
+          <div>
+            <header>
+              <h3>&lt;video&gt; y &lt;track&gt;</h3>
+              mirar los subtitulos
+            </header>
 
-          <video controls width="200">
-            <source src="videos/video.mp4" type="video/mp4" />
-            <track
-              src="subtitulos/subtitulos.vvt"
-              kind="subtitles"
-              srclang="es"
-              label="Español"
-            />
-          </video>
+            <video controls width="200">
+              <source src="videos/video.mp4" type="video/mp4" />
+              <track
+                src="subtitulos/subtitulos.vvt"
+                kind="subtitles"
+                srclang="es"
+                label="Español"
+              />
+            </video>
+          </div>
+
+          <div>
+            <header>
+              <h3>&lt;audio&gt;</h3>
+            </header>
+
+            <audio controls>
+              <source src="audios/audio.mp3" type="audio/mpeg" />
+            </audio>
+          </div>
+
+          <div>
+            <header>
+              <h3>&lt;iframe&gt;</h3>
+            </header>
+            <iframe
+              src="https://campus.utn.ac.cr/"
+              width="400"
+              height="200"
+              title="Esto es iframe"
+              style="border: 2px solid red"
+            >
+            </iframe>
+          </div>
         </div>
+      </section>
 
-        <div>
-          <header>
-            <h3>&lt;audio&gt;</h3>
-          </header>
-
-          <audio controls>
-            <source src="audios/audio.mp3" type="audio/mpeg" />
-          </audio>
-        </div>
-
-        <div>
-          <header>
-            <h3>&lt;iframe&gt;</h3>
-          </header>
-          <iframe
-            src="https://campus.utn.ac.cr/"
-            width="400"
-            height="200"
-            title="Esto es iframe"
-            style="border: 2px solid red"
-          >
-          </iframe>
-        </div>
-      </div>
-
-      <section>
+      <section id="Interactivos">
         <header>
           <h2>Interactivos</h2>
         </header>
         <div class="contenedor">
           <details>
             <summary>
-              <code> De que trata &lt;summary&gt; y &lt;details&gt; </code>
+              <code>
+                De que trata <span>&lt;summary&gt;</span> y
+                <span>&lt;details&gt;</span>
+              </code>
             </summary>
             <p>
               <code>
                 Details define un elemento que puede expandirse para ver mas, el
-                summary es su titulo</code
-              >
+                summary es su titulo
+              </code>
             </p>
           </details>
 
           <div>
             <dialog id="emerg">
-              <code>Utilizando el &lt;dialog&gt;</code>
+              <code>Utilizando el <span>&lt;dialog&gt;</span></code>
               <button onclick="document.getElementById('emerg').close()">
                 cerrar
               </button>
@@ -200,12 +225,12 @@
           </div>
 
           <button onclick="document.getElementById('emerg').showModal()">
-            Abrir diálogo
+            <p>Abrir diálogo</p>
           </button>
         </div>
       </section>
 
-      <section>
+      <section id="#textos">
         <header>
           <h2>Tipos de texto</h2>
         </header>
@@ -287,7 +312,7 @@
             <p>muestra las teclas <kbd>Ctrl</kbd></p>
           </div>
 
-          <div>
+          <div id="varios">
             <header>
               <h3>varios</h3>
             </header>
@@ -299,7 +324,7 @@
             </p>
           </div>
 
-          <div>
+          <div id="varios">
             <p>
               &lt;mark&gt; = <mark>Texto Resaltado</mark><br />
               &lt;small&gt; = <small>Texto pequeño</small><br />
@@ -307,27 +332,29 @@
               &lt;ins&gt; = <ins>Texto modificado</ins><br />
             </p>
           </div>
-          <div>
+          <div id="varios">
             <p>
               &lt;sub&gt; = <sub>subtexto</sub><br />
               &lt;sup&gt; = <sup>superíndice</sup><br />
               &lt;time&gt; = <time datetime="2025-09-24">fecha 24 sep 2025</time
               ><br />
               &lt;data&gt; = <data value="600">asigna un valor</data><br />
-              &lt;sup&gt; = se le da
+              &lt;span&gt; = se le da
               <span style="color: red">formato al texto</span>
             </p>
           </div>
         </div>
       </section>
 
-      <section>
+      <section id="textos">
         <header>
           <h2>Enlaces</h2>
         </header>
         <div class="contenedor2">
           <div>
-            <a href="https://campus.utn.ac.cr/">Campus con &lt;a&gt;</a>
+            <a href="https://campus.utn.ac.cr/"
+              >Campus con <span>&lt;a&gt;</span></a
+            >
           </div>
           <div>
             <header>
@@ -355,10 +382,29 @@
     </main>
 
     <footer>
-      <!--informacion del creador-->
+      <div class="caja fixed">
+        <img src="images/UTN.jpg" alt="utnlogo" width="80px" id="logoutn" />
+      </div>
+      <div class="visible">
+        Poder poner un texto largo de esta manera se logra con el
+        <span>&lt;scroll&gt;</span>
+      </div>
+
+      <div class="flex">
+        <div class="item">
+          <img src="images/Bandera.png" alt="" width="100px" />
+        </div>
+        <div class="item">
+          <img src="images/tico.png" alt="" width="100px" />
+        </div>
+        <div class="item">
+          <img src="images/tica.webp" alt="" width="100px" />
+        </div>
+      </div>
       <address>
         Pagina creada por Acxel Leiton.<br />
-        comando utilizado:<code>&lt;address&gt;</code>.<br />
+        comando utilizado:<code><span>&lt;address&gt;</span></code
+        >.<br />
       </address>
     </footer>
   </body>

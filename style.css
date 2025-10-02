@@ -1,41 +1,221 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  color: white;
+  font-size: large;
+}
+#primero {
+  background: #030303 url("images/rayas.jpg") repeat-x;
+  border-bottom: 1px solid;
+  margin: -5px;
+  text-align: center;
+}
+
+body {
+  background: url("images/alfombra.jpg") repeat;
+
+  background-color: #eee;
+}
 
 header h1 {
-    font-family: 'Georgia', serif;
-    font-size: 25px;
-    color: #030303;
+  font-family: "Georgia", serif;
+  font-size: 25px;
+  color: #030303;
+  background-color: rgba(255, 255, 255, 0.628);
+  margin: 0;
+  display: inline;
 }
 header h2 {
-    font-family: 'Georgia', serif;
-    font-size: 20px;
-    color: #cc2900;
+  font-family: "Georgia", serif;
+  font-size: 25px;
+  color: #ffffff;
+  margin: auto;
+  margin-top: 5px;
+  width: 200px;
+  font-weight: bolder;
 }
+
 header h3 {
-    font-family: 'Georgia', serif;
-    font-size: 15px;
-    color: #3600cc;
+  font-family: "Georgia", serif;
+  font-size: 15px;
+  color: #adcc00;
+  margin-bottom: 20px;
+  text-align: left;
+  font-weight: bold;
+  font-size: larger;
 }
+
 .contenedor {
-    display: flex; 
-    gap: 10px;     
-    
+  display: flex;
+  gap: 10px;
 }
+
 kbd {
-    background-color: #eee;  
-    border: 1px solid #aaa;   
-    padding: 2px 5px;         
-    border-radius: 3px;       
-    font-family: monospace;   
+  background-color: #4b4b4b;
+  border: 1px solid #aaa;
+  padding: 2px 5px;
+  border-radius: 3px;
+  font-family: monospace;
+  font-weight: bold;
+  font-size: larger;
 }
 .contenedor2 {
-    display: flex; 
-    gap: 40px;     
+  display: flex;
+  gap: 40px;
 }
 .contenedor > div {
-    padding: 10px;
-    border-right: 2px solid black; 
-     border-bottom: brown;
+  padding: 10px;
+  border-right: 2px solid rgb(255, 255, 255);
+  margin: 15px auto;
 }
 .contenedor > div:last-child {
-    border-right: none;
-   
+  border-right: none;
+}
+
+#avatar {
+  display: block;
+  margin: 0 auto;
+  background-color: #cc2900;
+  margin-bottom: 8px;
+}
+#listas {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+#listas div {
+  padding-right: 10px;
+  width: 700px;
+  margin: 15px auto;
+}
+
+#logohtml {
+  float: left;
+  margin: 10px;
+  width: 100px;
+}
+
+#multimedia {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+#multimedia div {
+  margin: 15px auto;
+}
+
+#Interactivos {
+  display: block;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+#Interactivos div {
+  margin: 15px auto;
+  padding-left: 100px;
+  padding-right: 250px;
+  padding-block: auto;
+}
+
+#textos {
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+#textos div {
+  margin: 25px auto;
+  padding-right: 50px;
+}
+
+.contenedor #Mulprimero {
+  padding-right: 5px;
+  padding-left: 10px;
+}
+
+span {
+  color: #adcc00;
+  font-size: larger;
+  font-weight: bold;
+}
+
+svg {
+  color: #adcc00;
+  font-size: larger;
+  font-weight: bold;
+}
+
+dialog {
+  background-color: #222;
+  color: #fff;
+  border: 2px solid #666;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+button {
+  background-color: #444;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #666;
+}
+
+mark {
+  background-color: red;
+}
+
+#varios p {
+  padding-bottom: 20px;
+  text-align: start;
+  padding-left: 80px;
+}
+
+.fixed {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+}
+
+#logoutn {
+  margin-bottom: -10px;
+}
+
+.visible {
+  overflow: scroll;
+  width: 150px;
+  height: 100px;
+  border: 1px solid;
+  margin: 10px;
+}
+
+.uno {
+  width: 150px;
+  height: 150px;
+  position: absolute;
+  top: 50px;
+  left: 50px;
+  background: red;
+  z-index: 1;
+}
+
+.flex {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  border: 2px solid black;
+}
+
+.item {
+  padding: 20px;
+  flex: 1 1 100px;
 }
